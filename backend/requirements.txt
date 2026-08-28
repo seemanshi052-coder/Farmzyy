@@ -14,6 +14,6 @@ requests==2.32.3
 
 openai==1.35.13
 
-python-multipart==0.0.9
+python-multipart==0.0.31
 
 starlette==0.37.2
